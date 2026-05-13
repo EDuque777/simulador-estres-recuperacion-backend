@@ -22,7 +22,9 @@ async function bootstrap(): Promise<void> {
   });
 
   app.enableCors({
-    origin: isProduction ? corsOrigins : true,
+    origin: isProduction ? corsOrigins : 'http://localhost:3000',
+    methods: ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE', 'OPTIONS'],
+    allowedHeaders: ['authorization', 'content-type'],
     credentials: true,
   });
 
