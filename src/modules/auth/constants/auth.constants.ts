@@ -17,6 +17,7 @@ export const AUTH_MESSAGES = {
   verificationCodeNotFound: 'Verification code not found',
   invalidVerificationCode: 'Invalid verification code',
   verificationCodeExpired: 'Verification code expired',
+  verificationCodeResent: 'Verification code sent successfully',
   signUpVerified: 'Email verified successfully. Signed in successfully',
   invalidCredentials: 'Invalid credentials',
   emailNotVerified: 'Email not verified',

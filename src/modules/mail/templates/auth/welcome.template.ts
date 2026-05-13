@@ -10,7 +10,7 @@ export type WelcomeTemplateParams = Readonly<{
 export async function renderWelcomeTemplate({
   firstName,
 }: WelcomeTemplateParams): Promise<EmailTemplate> {
-  const subject = 'Bienvenido a Mesa de Ayuda TI';
+  const subject = 'Bienvenido a el Simulador de Estres y Recupereacion';
   const html = await renderMjml(
     buildBaseEmailLayout({
       title: subject,
@@ -24,7 +24,7 @@ export async function renderWelcomeTemplate({
             Tu cuenta fue verificada correctamente.
           </mj-text>
           <mj-text>
-            Ya puedes usar la aplicacion de Mesa de Ayuda TI.
+            Ya puedes usar el Simulador de Estres y Recupereacion.
           </mj-text>
         </mj-column>
       `,

@@ -27,7 +27,7 @@ export function buildBaseEmailLayout({
         <mj-section background-color="#0f172a" padding="24px 28px">
           <mj-column>
             <mj-text color="#ffffff" font-size="20px" font-weight="700" line-height="24px">
-              Mesa de Ayuda TI
+              Simulador de Estres y Recupereacion
             </mj-text>
           </mj-column>
         </mj-section>
@@ -45,7 +45,7 @@ export function buildBaseEmailLayout({
         <mj-section background-color="#ffffff" padding="18px 28px 30px">
           <mj-column>
             <mj-text color="#64748b" font-size="12px" line-height="18px">
-              Este correo fue enviado automaticamente por Mesa de Ayuda TI.
+              Este correo fue enviado automaticamente por el Simulador de Estres y Recupereacion.
             </mj-text>
           </mj-column>
         </mj-section>
